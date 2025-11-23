@@ -111,11 +111,6 @@ export default function UserAuth({
               )}
             </button>
           </form>
-
-          {/* Demo hint */}
-          <div className="mt-6 text-xs text-white/50">
-            Demo codes: admin2024, cardgen123, studio2024, testuser, demo123
-          </div>
         </div>
       </div>
     </div>
